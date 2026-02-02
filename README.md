@@ -1,8 +1,8 @@
 # Experiment 2 – Word Counter Web Application
 
 ## Student Details
-- Name: kanish dhiman
-- GitHub Username: Kanish
+- Name: Aditya Bhardwaj
+- GitHub Username: aditya-16-cu
 - Experiment No: 2
 
 ## Project Description
